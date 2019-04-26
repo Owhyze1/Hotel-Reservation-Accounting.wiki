@@ -1,1 +1,1 @@
-![Data Flow Diagram for Accounting System](C:\Users\Owhyz_000\Documents\Education\Courses\2018 Spring\CMSC 330 Software Engineering Principle\Level 1 Data Flow Diagram (Accounting System).png)Welcome to the Hotel-Reservation-Accounting wiki!
+Data Flow Diagram for Accounting![Data Flow Diagram](https://github.com/Owhyze1/Hotel-Reservation-Accounting/blob/master/Level%201%20Data%20Flow%20Diagram%20(Accounting%20System).png)
